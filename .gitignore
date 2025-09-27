@@ -2,3 +2,6 @@ output/
 freetype*/
 SDL2*/
 *.tar.gz
+jpeg-9e/
+libpng*/
+zlib*/

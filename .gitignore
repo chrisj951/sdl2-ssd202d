@@ -1,0 +1,4 @@
+output/
+freetype*/
+SDL2*/
+*.tar.gz
